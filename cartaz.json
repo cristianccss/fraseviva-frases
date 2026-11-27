@@ -11,7 +11,8 @@
    "titulo": "As Novas Desventuras de Cliff Booth",
    "original": "The Adventures of Cliff Booth",
    "ano": 2026,
-   "estreia": "2026-11-25"
+   "estreia": "2026-11-25",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/d/d1/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "titulo": "O Intruso",
@@ -23,13 +24,15 @@
    "titulo": "Leviticus: Ritual de Sangue",
    "original": "Leviticus",
    "ano": 2026,
-   "estreia": "2026-11-26"
+   "estreia": "2026-11-26",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/f/f7/Leviticus_%28film%29_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "titulo": "O Ser Querido",
    "original": "El ser querido",
    "ano": 2026,
-   "estreia": "2026-11-26"
+   "estreia": "2026-11-26",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/b/b7/El_Ser_Querido_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "titulo": "Yellow Cake",
@@ -65,7 +68,8 @@
    "titulo": "Tudo Pode Ser Visto",
    "original": "Tudo Pode Ser Visto",
    "ano": 2026,
-   "estreia": "2026-11-26"
+   "estreia": "2026-11-26",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/1/17/You_Can_See_Everything_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "titulo": "Retratos da Várzea",
@@ -77,13 +81,15 @@
    "titulo": "Eu Sou o Rocky",
    "original": "I Play Rocky",
    "ano": 2026,
-   "estreia": "2026-11-19"
+   "estreia": "2026-11-19",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/1/1e/I_Play_Rock_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "titulo": "Jogos Vorazes: Amanhecer na Colheita",
    "original": "The Hunger Games: Sunrise on the Reaping",
    "ano": 2026,
-   "estreia": "2026-11-19"
+   "estreia": "2026-11-19",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/b/ba/The_Hunger_Games_-_Sunrise_on_the_Reaping.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "titulo": "Ramayana: O Nascimento de uma Lenda",
