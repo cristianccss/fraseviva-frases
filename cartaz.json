@@ -1,6 +1,60 @@
 {
- "atualizado": "2026-11-27",
+ "atualizado": "2026-12-07",
  "filmes": [
+  {
+   "titulo": "Noite Ainda Mais Infeliz",
+   "original": "Violent Night 2",
+   "ano": 2026,
+   "estreia": "2026-12-03"
+  },
+  {
+   "titulo": "Ray Gunn",
+   "original": "Ray Gunn",
+   "ano": 2026,
+   "estreia": "2026-12-03"
+  },
+  {
+   "titulo": "Minotauro",
+   "original": "Minotaur",
+   "ano": 2026,
+   "estreia": "2026-12-03"
+  },
+  {
+   "titulo": "Psicopata Vitoriana",
+   "original": "Victorian Psycho",
+   "ano": 2025,
+   "estreia": "2026-12-03"
+  },
+  {
+   "titulo": "O Nascimento de Cristo: ZERO D.C.",
+   "original": "Zero A.D.",
+   "ano": 2026,
+   "estreia": "2026-12-03"
+  },
+  {
+   "titulo": "Verão da Lata",
+   "original": "Verão da Lata",
+   "ano": 2026,
+   "estreia": "2026-12-03"
+  },
+  {
+   "titulo": "Amadeo e o Hipotético Mundo Novo",
+   "original": "Amadeo e o Hipotético Mundo Novo",
+   "ano": 2026,
+   "estreia": "2026-12-03"
+  },
+  {
+   "titulo": "Uma em Mil",
+   "original": "Uma em Mil",
+   "ano": 2026,
+   "estreia": "2026-12-03"
+  },
+  {
+   "titulo": "Ciclo",
+   "original": "Ciclo",
+   "ano": 2026,
+   "estreia": "2026-12-03"
+  },
   {
    "titulo": "Entrando numa Grande Fria",
    "original": "Focker-in-Law",
