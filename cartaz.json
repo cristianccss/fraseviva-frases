@@ -1,6 +1,82 @@
 {
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-17",
  "filmes": [
+  {
+   "titulo": "Duna: Parte Três",
+   "original": "Dune: Part Three",
+   "ano": 2026,
+   "estreia": "2026-12-17",
+   "capa": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Dune_part_three_title_with_orange_awesome_background.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "titulo": "Vingadores: Doutor Destino",
+   "original": "Avengers: Doomsday",
+   "ano": 2026,
+   "estreia": "2026-12-17",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/e/ee/Avengers_Doomsday_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "titulo": "Malu Tatu",
+   "original": "Malu Tatu",
+   "ano": 2026,
+   "estreia": "2026-12-17"
+  },
+  {
+   "titulo": "Intervenção",
+   "original": "Intervenção",
+   "ano": 2026,
+   "estreia": "2026-12-17"
+  },
+  {
+   "titulo": "Filhas da Noite",
+   "original": "Filhas da Noite",
+   "ano": 2026,
+   "estreia": "2026-12-17"
+  },
+  {
+   "titulo": "Cinco Júlias",
+   "original": "Cinco Júlias",
+   "ano": 2026,
+   "estreia": "2026-12-24"
+  },
+  {
+   "titulo": "Behemoth! – Uma Vida Composta em Peças",
+   "original": "Behemoth!",
+   "ano": 2026,
+   "estreia": "2026-12-10",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/7/74/Behemoth_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "titulo": "Shrek (25º Aniversário)",
+   "original": "Shrek",
+   "ano": 2001,
+   "estreia": "2026-12-10"
+  },
+  {
+   "titulo": "Talismã",
+   "original": "Talismã",
+   "ano": 2026,
+   "estreia": "2026-12-10"
+  },
+  {
+   "titulo": "A Última Praia",
+   "original": "A Última Praia",
+   "ano": 2026,
+   "estreia": "2026-12-10"
+  },
+  {
+   "titulo": "O Sertão das Nossas Memórias",
+   "original": "O Sertão das Nossas Memórias",
+   "ano": 2026,
+   "estreia": "2026-12-10"
+  },
+  {
+   "titulo": "Godzilla Minus Zero",
+   "original": "Godzilla Minus Zero",
+   "ano": 2026,
+   "estreia": "2026-12-10",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/0/09/Godzilla_Minus_Zero_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
   {
    "titulo": "Noite Ainda Mais Infeliz",
    "original": "Violent Night 2",
@@ -89,24 +165,6 @@
    "capa": "https://upload.wikimedia.org/wikipedia/pt/b/b7/El_Ser_Querido_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
-   "titulo": "Yellow Cake",
-   "original": "Yellow Cake",
-   "ano": 2026,
-   "estreia": "2026-11-26"
-  },
-  {
-   "titulo": "Os Irmãos Segreto",
-   "original": "Os Irmãos Segreto",
-   "ano": 2026,
-   "estreia": "2026-11-26"
-  },
-  {
-   "titulo": "Dona Onete – Meu Coração Neste Pedacinho Aqui",
-   "original": "Dona Onete – Meu Coração Neste Pedacinho Aqui",
-   "ano": 2026,
-   "estreia": "2026-11-26"
-  },
-  {
    "titulo": "Bárbara Não Lhe Adora",
    "original": "Bárbara Não Lhe Adora",
    "ano": 2026,
@@ -126,30 +184,11 @@
    "capa": "https://upload.wikimedia.org/wikipedia/pt/1/17/You_Can_See_Everything_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
-   "titulo": "Retratos da Várzea",
-   "original": "Retratos da Várzea",
-   "ano": 2026,
-   "estreia": "2026-11-26"
-  },
-  {
-   "titulo": "Eu Sou o Rocky",
-   "original": "I Play Rocky",
-   "ano": 2026,
-   "estreia": "2026-11-19",
-   "capa": "https://upload.wikimedia.org/wikipedia/pt/1/1e/I_Play_Rock_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-  },
-  {
    "titulo": "Jogos Vorazes: Amanhecer na Colheita",
    "original": "The Hunger Games: Sunrise on the Reaping",
    "ano": 2026,
    "estreia": "2026-11-19",
    "capa": "https://upload.wikimedia.org/wikipedia/pt/b/ba/The_Hunger_Games_-_Sunrise_on_the_Reaping.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-  },
-  {
-   "titulo": "Ramayana: O Nascimento de uma Lenda",
-   "original": "Ramayana",
-   "ano": 2026,
-   "estreia": "2026-11-19"
   }
  ]
 }
