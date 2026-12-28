@@ -1,19 +1,37 @@
 {
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-28",
  "filmes": [
+  {
+   "titulo": "Covarde",
+   "original": "Coward",
+   "ano": 2026,
+   "estreia": "2026-12-31",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/0/03/Coward_2026_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+   "titulo": "Uivo de Inverno",
+   "original": "Uivo de Inverno",
+   "ano": 2026,
+   "estreia": "2026-12-31"
+  },
+  {
+   "titulo": "Cinco Júlias",
+   "original": "Cinco Júlias",
+   "ano": 2026,
+   "estreia": "2026-12-24"
+  },
+  {
+   "titulo": "Victor, como Hugo",
+   "original": "Victor comme tout le monde",
+   "ano": 2026,
+   "estreia": "2026-12-24"
+  },
   {
    "titulo": "Duna: Parte Três",
    "original": "Dune: Part Three",
    "ano": 2026,
    "estreia": "2026-12-17",
    "capa": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Dune_part_three_title_with_orange_awesome_background.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-  },
-  {
-   "titulo": "Vingadores: Doutor Destino",
-   "original": "Avengers: Doomsday",
-   "ano": 2026,
-   "estreia": "2026-12-17",
-   "capa": "https://upload.wikimedia.org/wikipedia/pt/e/ee/Avengers_Doomsday_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "titulo": "Malu Tatu",
@@ -34,10 +52,11 @@
    "estreia": "2026-12-17"
   },
   {
-   "titulo": "Cinco Júlias",
-   "original": "Cinco Júlias",
+   "titulo": "Vingadores: Doutor Destino",
+   "original": "Avengers: Doomsday",
    "ano": 2026,
-   "estreia": "2026-12-24"
+   "estreia": "2026-12-16",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/e/ee/Avengers_Doomsday_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "titulo": "Behemoth! – Uma Vida Composta em Peças",
@@ -135,20 +154,8 @@
    "titulo": "Entrando numa Grande Fria",
    "original": "Focker-in-Law",
    "ano": 2026,
-   "estreia": "2026-11-26"
-  },
-  {
-   "titulo": "As Novas Desventuras de Cliff Booth",
-   "original": "The Adventures of Cliff Booth",
-   "ano": 2026,
-   "estreia": "2026-11-25",
-   "capa": "https://upload.wikimedia.org/wikipedia/pt/d/d1/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-  },
-  {
-   "titulo": "O Intruso",
-   "original": "O Intruso",
-   "ano": 2026,
-   "estreia": "2026-11-26"
+   "estreia": "2026-11-26",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/3/33/Focker_In-Law_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "titulo": "Leviticus: Ritual de Sangue",
@@ -165,12 +172,6 @@
    "capa": "https://upload.wikimedia.org/wikipedia/pt/b/b7/El_Ser_Querido_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
-   "titulo": "Bárbara Não Lhe Adora",
-   "original": "Bárbara Não Lhe Adora",
-   "ano": 2026,
-   "estreia": "2026-11-26"
-  },
-  {
    "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
    "original": "Enfeitiçadas: Bem-vindos a Hexe",
    "ano": 2026,
@@ -184,11 +185,11 @@
    "capa": "https://upload.wikimedia.org/wikipedia/pt/1/17/You_Can_See_Everything_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
-   "titulo": "Jogos Vorazes: Amanhecer na Colheita",
-   "original": "The Hunger Games: Sunrise on the Reaping",
+   "titulo": "As Novas Desventuras de Cliff Booth",
+   "original": "The Adventures of Cliff Booth",
    "ano": 2026,
-   "estreia": "2026-11-19",
-   "capa": "https://upload.wikimedia.org/wikipedia/pt/b/ba/The_Hunger_Games_-_Sunrise_on_the_Reaping.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   "estreia": "2026-11-25",
+   "capa": "https://upload.wikimedia.org/wikipedia/pt/d/d1/The_Further_Mis-Adventures_of_Cliff_Booth_poster.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   }
  ]
 }
